@@ -1,0 +1,22 @@
+{
+  "name": "hello-world-nodejs",
+  "version": "1.0.0",
+  "description": "A production-ready Hello World Node.js application containerized with Docker and deployed via GitHub Actions CI/CD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "docker",
+    "github-actions",
+    "ci-cd",
+    "hello-world"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
